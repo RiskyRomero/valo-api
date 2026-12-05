@@ -110,8 +110,8 @@ export type Locales =
   | "th-TH"
   | "tr-TR"
   | "vi-VN"
-  | "zn-CN"
-  | "zn-TW";
+  | "zh-CN"
+  | "zh-TW";
 
 export type RawTypes =
   | "competitiveupdates"
